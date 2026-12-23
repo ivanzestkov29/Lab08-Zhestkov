@@ -112,26 +112,26 @@
 // Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
 
 // Вариант 2
-int positiveSum = 0;
-Console.WriteLine("Введите числа (0 — завершить):");
-int number = int.Parse(Console.ReadLine()!);
-while (number != 0)
-{
-    if (number > 0)
-    {
-        positiveSum += number;
-    }
-    number = int.Parse(Console.ReadLine()!);
-}
-Console.WriteLine($"Сумма положительных чисел: {positiveSum}");
+// int positiveSum = 0;
+// Console.WriteLine("Введите числа (0 — завершить):");
+// int number = int.Parse(Console.ReadLine()!);
+// while (number != 0)
+// {
+//     if (number > 0)
+//     {
+//         positiveSum += number;
+//     }
+//     number = int.Parse(Console.ReadLine()!);
+// }
+// Console.WriteLine($"Сумма положительных чисел: {positiveSum}");
 
 // Вариант 4
-int symbolCount = 0;
-Console.WriteLine("Введите символы (q — завершить):");
-char symbol = char.Parse(Console.ReadLine()!);
-while (symbol != 'q')
-{
-    symbolCount++;
-    symbol = char.Parse(Console.ReadLine()!);
-}
-Console.WriteLine($"Количество символов: {symbolCount}");
+// int symbolCount = 0;
+// Console.WriteLine("Введите символы (q — завершить):");
+// char symbol = char.Parse(Console.ReadLine()!);
+// while (symbol != 'q')
+// {
+//     symbolCount++;
+//     symbol = char.Parse(Console.ReadLine()!);
+// }
+// Console.WriteLine($"Количество символов: {symbolCount}");
